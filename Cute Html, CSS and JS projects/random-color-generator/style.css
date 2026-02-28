@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(209, 238, 245);
+}
+
+.container {
+    background-color: rgba(247, 240, 240, 0.715);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 1rem;
+    border: none;
+    border-radius: 1em;
+    overflow: hidden;
+    width: 100%;
+    max-width: 70%;
+    margin: 1rem;
+
+}
+
+h1 {
+    margin-bottom: 10px;
+    position: relative;
+    font-size: 2rem;
+    color: rgb(37, 36, 36);
+    text-align: center;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    width: 60%;
+    bottom: 0;
+    height: 3px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-image: linear-gradient(to right, rgb(100, 235, 247), rgb(244, 111, 244));
+}
+
+
+.card-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+}
+
+.card {
+    align-items: center;
+    margin: 1rem;
+    background-color: rgb(252, 255, 255);
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.color {
+    min-height: 10rem;
+    border-radius: 1rem;
+    margin-bottom: 10px;
+
+}
+
+.color-info {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 1rem;
+
+}
+
+button {
+    background: none;
+    border: none;
+
+}
+
+.copy-btn {
+    color: darkgrey;
+    background: none;
+}
+
+.generate-btn {
+    background-image: linear-gradient(143deg, rgb(223, 67, 223), rgb(170, 4, 4));
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 3rem;
+    text-align: center;
+    display: block;
+    width: 100%;
+    max-width: 10rem;
+    margin: 10px auto;
+
+
+}
+
+@media (max-width:426px) {
+    h1 {
+        font-size: 1rem;
+
+    }
+
+    .generate-btn {
+        max-width: 5rem;
+        padding: 5px;
+        font-size: 10px;
+    }
+
+    .container {
+        margin: 10px
+    }
+
+    .card-container {
+        grid-template-columns: repeat(auto-fit, minmax(100px ,1fr));
+    }
+
+    .color {
+        min-height: 5rem;
+        border-radius: 1rem;
+        margin-bottom: 5px;
+
+    }
+
+    .color-info {
+        font-size: 10px;
+        padding: 3px
+    }
+
+    .card {
+        padding: 3px
+    }
+}

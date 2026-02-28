@@ -1,0 +1,46 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+   
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: rgb(235, 252, 251);
+}
+.container{
+ display:flex;
+ justify-content: center;
+ flex-direction: column;
+ gap: 2rem;
+ align-items: center;
+ min-height: 10rem;
+ min-width: 15rem;
+ background-color: bisque;
+ border-radius: 10px;
+ padding: 2rem;
+
+}
+#timer{
+    font-size: 3rem;
+}
+#pause{
+    color: orange;
+
+}
+#start{
+     color: rgb(99, 158, 12);
+}
+#stop{
+    color: red;
+}
+button{
+    background:none;
+    border: none;
+    padding: 10px;
+    font-size: 2rem;
+
+}

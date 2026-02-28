@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-color: #F9DDE1;
+
+}
+#container{
+ height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+img{
+    height: 100px;
+    margin: auto;
+   
+}
+
+
+#model{
+    display: none;
+    margin: 1rem;
+    padding: 1 rem;
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    animation-name: animatemodel ;
+    animation-duration: 0.4s;
+}
+
+@keyframes animatemodel {
+    from{
+        margin-top: -300px;
+        opacity: 0;
+    }
+    to{
+        top:50%;
+        opacity:1;
+    }
+}
+p, #close-button{
+     margin: 0rem 1rem;
+   
+}
+
+#find-btn{
+ display: grid;
+ place-content: center;
+ padding: 1rem 1rem;
+ border: none;
+ border-radius: 10px;
+ background-color: #fcb8c3;
+ color: #530613;
+ font-size: 1.5rem;
+ cursor: pointer;
+ box-shadow: 2px 5px rebeccapurple;
+ transition: all 0.3 ease-in;
+}
+#find-btn:active{
+    background-color: rgb(236, 179, 187); 
+  box-shadow: 0 2px 0 rgb(92, 46, 138); 
+  transform: translateY(3px);
+}
+
+
+#close-button{
+    font-size: 20px;
+    border-radius: 50rem;
+    border: none;
+    padding: 0 1rem;
+    margin-top: 5px;
+    transition: all 0.3s ease-in
+
+}
+#close-button:hover{
+    background-color: rgb(205, 25, 25);
+    color: whitesmoke
+}
